@@ -1,6 +1,8 @@
-:- begin_tests(familia).
-
 :- consult(familia).
+
+:- set_test_options([format(log)]).
+
+:- begin_tests(familia).
 
 test("padre existente", nondet) :-
   padre(homero, bart).

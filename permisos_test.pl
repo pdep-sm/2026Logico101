@@ -1,6 +1,8 @@
-:- begin_tests(permisos).
-
 :- consult(permisos).
+
+:- set_test_options([format(log)]).
+
+:- begin_tests(permisos).
 
 test("usuario existente") :-
   usuario(tom).
